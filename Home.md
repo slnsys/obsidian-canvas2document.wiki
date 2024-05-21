@@ -23,6 +23,14 @@ In the second step, in addition to canvas and the file from the 1st step, anothe
 
 <img src="images/dirstruct.png" alt="dirstruct" width="400"/>
 
+# How to convert only a subpart of the canvas
+
+There is not yet an accessible canvas api, so we cannot read the selection of nodes and other elements in the canvas.
+In order to convert only one subset of elements, simply copy them to another canvas and use it to convert it.
+
+<img src="images/copyparts.png" alt="copyparts" width="400"/>
+
+
 # Efficient usage of the plugin
 
 * **Use shortuts**
