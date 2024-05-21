@@ -1,1 +1,6 @@
 [Plugin page @obsidian](https://obsidian.md/plugins?id=canvas2document)
+
+- [Handling complex hierarchical canvas structures](#handling-complex-hierarchical-canvas-structures)
+- [Generated files from the conversion process](#generated-files-from-the-conversion-process)
+- [Efficient usage of the plugin](#efficient-usage-of-the-plugin)
+
