@@ -14,6 +14,13 @@ Canvas2document tries to adopt the hierarchy as well as possible by reading the 
 
 <img src="images/largehierarch_toc.png" alt="metaheader" width="250"/>
 
+## Multi references
+
+multi references (child has multiple parents) is per default handled in way that only one of references is read, so that the child appears only once on one of its parents
+
+## Circular references
+
+to faq, c2d works in documenting  context, so bedenke, was Du an Struktur dort Wirklich haben möchtest. Es geht vor allem darum, die Elemente vollständig zu transferieren, dann ggf. Anpassung von Hand, mache Graph Strukturen ergeben keinen Sinn. 
 
 # Generated files from the conversion process
 
@@ -33,5 +40,40 @@ In order to convert only one subset of elements, simply copy them to another can
 
 # Efficient usage of the plugin
 
-* **Use shortuts**
-* **Use Commandr**
+## Shortcuts
+
+Wenn Du relativ oft mit Canvas-Konvertierung in einem Schreibprozess arbeitest, kann es sinnvoll sein, die beiden Funktionen von Canvas2Document auf einen Hotkey (keyboard shortcut) zu legen:
+
+  ![alt text](images/image.png)
+
+## Commandr
+
+Das wundervolle Commandr-Plugin ermöglicht es, diverse Funktionen von Core Obsidian und allen Plugins als klickbare Buttons oder Menü-Einträge an zahlreichen Stellen im Obsidian UI zu platzieren:
+
+
+![alt text](images/commandr-menu.png)
+
+![alt text](images/commandr-toolbar.png)
+
+
+# _s INBOX
+## obsi settings Optionen in docs
+Multi appearance
+filenames as level 1 headings
+
+auch labels aid edges und groups
+
+volles unreleased doc in changelog
+
+## TOC
+- [Handling complex hierarchical canvas structures](#handling-complex-hierarchical-canvas-structures)
+  - [Multi references](#multi-references)
+  - [Circular references](#circular-references)
+- [Generated files from the conversion process](#generated-files-from-the-conversion-process)
+- [How to convert only a subpart of the canvas](#how-to-convert-only-a-subpart-of-the-canvas)
+- [Efficient usage of the plugin](#efficient-usage-of-the-plugin)
+  - [Shortcuts](#shortcuts)
+  - [Commandr](#commandr)
+- [\_s INBOX](#_s-inbox)
+  - [obsi settings Optionen in docs](#obsi-settings-optionen-in-docs)
+  - [TOC](#toc)
