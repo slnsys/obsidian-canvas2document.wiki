@@ -42,38 +42,16 @@ In order to convert only one subset of elements, simply copy them to another can
 
 ## Shortcuts
 
-Wenn Du relativ oft mit Canvas-Konvertierung in einem Schreibprozess arbeitest, kann es sinnvoll sein, die beiden Funktionen von Canvas2Document auf einen Hotkey (keyboard shortcut) zu legen:
+If you work in a writing process relatively often, it may make sense to put the two functions of canvas2document on a hotkey (keyboard shortcut):
 
   ![alt text](images/image.png)
 
 ## Commandr
 
-Das wundervolle Commandr-Plugin ermöglicht es, diverse Funktionen von Core Obsidian und allen Plugins als klickbare Buttons oder Menü-Einträge an zahlreichen Stellen im Obsidian UI zu platzieren:
+The wonderful commandr plugin makes it possible to place various functions of core obsidian and all plugins as clickable buttons or menu entries in numerous places in the obsidian UI:
 
 
 ![alt text](images/commandr-menu.png)
 
 ![alt text](images/commandr-toolbar.png)
 
-
-# _s INBOX
-## obsi settings Optionen in docs
-Multi appearance
-filenames as level 1 headings
-
-auch labels aid edges und groups
-
-volles unreleased doc in changelog
-
-## TOC
-- [Handling complex hierarchical canvas structures](#handling-complex-hierarchical-canvas-structures)
-  - [Multi references](#multi-references)
-  - [Circular references](#circular-references)
-- [Generated files from the conversion process](#generated-files-from-the-conversion-process)
-- [How to convert only a subpart of the canvas](#how-to-convert-only-a-subpart-of-the-canvas)
-- [Efficient usage of the plugin](#efficient-usage-of-the-plugin)
-  - [Shortcuts](#shortcuts)
-  - [Commandr](#commandr)
-- [\_s INBOX](#_s-inbox)
-  - [obsi settings Optionen in docs](#obsi-settings-optionen-in-docs)
-  - [TOC](#toc)
