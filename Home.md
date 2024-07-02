@@ -16,11 +16,11 @@ Canvas2document tries to adopt the hierarchy as well as possible by reading the 
 
 ## Multi references
 
-multi references (child has multiple parents) is per default handled in way that only one of references is read, so that the child appears only once on one of its parents
+Multi references (child has multiple parents) is per default handled in a way that only one of references is read, so that the child appears only once on one of its parents.
 
 ## Circular references
 
-to faq, c2d works in documenting  context, so bedenke, was Du an Struktur dort Wirklich haben möchtest. Es geht vor allem darum, die Elemente vollständig zu transferieren, dann ggf. Anpassung von Hand, mache Graph Strukturen ergeben keinen Sinn. 
+Canvas2document Works in Documenting Context, keep in mind what you really want to have in the structure.It is primarily about transferring the elements completely, then adaptation by hand, mirroring diverse graph structures make no sense in the target document.
 
 # Generated files from the conversion process
 
