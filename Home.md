@@ -32,10 +32,19 @@ In the second step, in addition to canvas and the file from the 1st step, anothe
 
 # How to convert only a subpart of the canvas
 
-There is not yet an accessible canvas api, so we cannot read the selection of nodes and other elements in the canvas.
-In order to convert only one subset of elements, simply copy them to another canvas and use it to convert it.
+When you trigger a conversion, a modal dialog appears asking you to choose a **conversion mode**. This lets you control which nodes are included in the output document.
 
-<img src="images/copyparts.png" alt="copyparts" width="400"/>
+| Mode | Description |
+|---|---|
+| **all** | Converts every node in the canvas |
+| **selected** | Converts only the nodes currently selected in the canvas |
+| **any color** | Converts all nodes that have a color tag assigned |
+| **no color** | Converts only nodes that have no color tag |
+| **single color** | Converts nodes matching one specific color, chosen from a dropdown |
+
+The dialog shows node counts next to each option so you know how many nodes will be included before you proceed.
+
+**Tip:** To convert by selection, first select the nodes in the canvas (click or rubber-band select), then trigger the conversion and pick the *selected* mode.
 
 
 # Efficient usage of the plugin
